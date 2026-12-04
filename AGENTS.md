@@ -13,7 +13,7 @@ Canonical files:
 - `candy/plugin-oci/` — the Go source: `plugin.go`, `merge.go` (the layer-merge
   engine), `inspect_user.go`, `cache_transport.go`, `schema/oci.cue`, and
   `cmd/serve/main.go`.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — user overview only; never agent guidance.
 
 ## Load these skills first (R0)
