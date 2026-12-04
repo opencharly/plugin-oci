@@ -44,7 +44,7 @@ the `oci_plugin.go` shim.
   `merge.go` (the layer-merge engine), `inspect_user.go`, `cache_transport.go`,
   `schema/oci.cue` (the self-contained `#OciPlugin`), and `cmd/serve/main.go`.
 - `charly.yml` — the root project manifest (`discover: candy`).
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 
 ## Related
 
