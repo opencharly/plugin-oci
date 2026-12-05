@@ -151,10 +151,10 @@ func TestCacheInsecureOptionParsed(t *testing.T) {
 	if err != nil {
 		t.Fatalf("parse without options: %v", err)
 	}
-	if insecure.Context().Registry.Scheme() != "http" {
-		t.Fatalf("Insecure must select the http scheme, got %q", insecure.Context().Registry.Scheme())
+	if insecure.Context().Scheme() != "http" {
+		t.Fatalf("Insecure must select the http scheme, got %q", insecure.Context().Scheme())
 	}
-	if secure.Context().Registry.Scheme() == "http" {
+	if secure.Context().Scheme() == "http" {
 		t.Fatal("without Insecure a non-localhost registry must use https")
 	}
 }
