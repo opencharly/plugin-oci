@@ -4,7 +4,7 @@ go 1.26.8
 
 require (
 	github.com/google/go-containerregistry v0.20.7
-	github.com/opencharly/sdk v0.2026341.1038
+	github.com/opencharly/sdk v0.2026341.1353
 )
 
 require (
