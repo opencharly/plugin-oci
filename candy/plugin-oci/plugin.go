@@ -32,8 +32,6 @@ import (
 //go:embed schema/*.cue
 var schemaFS embed.FS
 
-// calver is this plugin candy's CalVer identity (matches charly.yml version:).
-
 // NewProvider returns the oci provider (verb:oci — the merge + inspect-user internal ops).
 func NewProvider() pb.ProviderServer { return &provider{} }
 
@@ -43,7 +41,8 @@ func NewProvider() pb.ProviderServer { return &provider{} }
 // OciOp env discriminator), so the schema documents the op vocabulary rather than a
 // structured plugin_input.
 func NewMeta() pb.PluginMetaServer {
-	return sdk.NewMeta([]sdk.ProvidedCapability{{Class: "verb", Word: "oci"}},
+	return sdk.NewMeta(
+		[]sdk.ProvidedCapability{{Class: "verb", Word: "oci"}},
 		schemaFS)
 }
 
