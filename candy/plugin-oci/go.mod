@@ -4,7 +4,7 @@ go 1.26.8
 
 require (
 	github.com/google/go-containerregistry v0.20.7
-	github.com/opencharly/sdk v0.2026341.1003
+	github.com/opencharly/sdk v0.2026341.1038
 )
 
 require (
@@ -34,7 +34,7 @@ require (
 	github.com/mitchellh/go-homedir v1.1.0 // indirect
 	github.com/mitchellh/go-wordwrap v1.0.1 // indirect
 	github.com/oklog/run v1.1.0 // indirect
-	github.com/opencharly/spec v0.2026340.1309
+	github.com/opencharly/spec v0.2026341.918
 	github.com/opencontainers/go-digest v1.0.0 // indirect
 	github.com/opencontainers/image-spec v1.1.1 // indirect
 	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
