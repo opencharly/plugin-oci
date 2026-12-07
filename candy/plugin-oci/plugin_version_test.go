@@ -16,6 +16,12 @@ func TestNewMetaServesTheDerivedVersion(t *testing.T) {
 	defer func() { sdk.PluginVersion = old }()
 	sdk.PluginVersion = "vTEST-wave"
 
+	// sdk.Version is the derivation the constructor serves; it exists from the sdk
+	// release this module pins, so the test does not build without that pin.
+	if got := sdk.Version(); got != "vTEST-wave" {
+		t.Fatalf("sdk.Version() = %q, want the injected version vTEST-wave", got)
+	}
+
 	caps, err := NewMeta().Describe(context.Background(), &pb.Empty{})
 	if err != nil {
 		t.Fatal(err)
